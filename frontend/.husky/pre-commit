@@ -1,0 +1,6 @@
+echo "Running lint and format checks..."
+pnpm exec lint-staged
+
+# check for build errors
+echo "Running build check..."
+pnpm run build
